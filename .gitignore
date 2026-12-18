@@ -1,0 +1,24 @@
+# Compiled binaries & MSVC / CUDA build artifacts
+*.exe
+*.obj
+*.o
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.res
+
+# Build directories
+build/
+out/
+x64/
+Debug/
+Release/
+
+# IDE & OS files
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
